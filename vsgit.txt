@@ -1,2 +1,3 @@
 gitのテスト
 ２行目の作成
+git commit -m "三行目"
